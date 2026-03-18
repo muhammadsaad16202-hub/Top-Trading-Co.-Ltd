@@ -17,6 +17,42 @@ const cars = [
       "./images/toyota-prius-2021-2.jpg",
     ],
   },
+  {
+    name: "Volkswagen Polo",
+    priceYen: 285000,
+    description: "Model 2013",
+    images: [
+      "./images/volkswagen1.jpeg",
+      "./images/volkswagen2.jpeg",
+    ],
+  },
+  {
+    name: "Volkswagen Golf",
+    priceYen: 311000,
+    description: "Model not specified",
+    images: [
+      "./images/golf1.jpeg",
+      "./images/golf2.jpeg",
+    ],
+  },
+  {
+    name: "Honda Fit Hybrid",
+    priceYen: 281000,
+    description: "Model not specified",
+    images: [
+      "./images/honda fit.jpeg",
+      "./images/honda fit1.jpeg",
+    ],
+  },
+  {
+    name: "Honda Fit Hybrid",
+    priceYen: 300000,
+    description: "Model not specified",
+    images: [
+      "./images/honda fit w.jpeg",
+      "./images/honda fit w1.jpeg",
+    ],
+  },
 ];
 
 const welcomeScreen = document.getElementById("welcome-screen");

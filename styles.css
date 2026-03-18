@@ -193,7 +193,7 @@ body {
 
 .cars-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.2rem;
   margin-top: 1.2rem;
 }
@@ -412,6 +412,10 @@ footer {
 }
 
 @media (max-width: 760px) {
+  .cars-grid {
+    grid-template-columns: 1fr;
+  }
+
   .top-nav {
     flex-direction: column;
     align-items: flex-start;
