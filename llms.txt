@@ -1,0 +1,33 @@
+# Top Trading Co., Ltd.
+
+> Top Trading Co., Ltd. is a Japanese used car exporter based in Okayama, Japan. The company buys cars from Japanese auto auctions and exports them worldwide. Buyers can browse available cars with photos and yen prices on the website and contact the company on WhatsApp for price and shipping details to their port.
+
+## Company
+
+- Name: Top Trading Co., Ltd.
+- Location: 4-8-21 Minamikata, Kita-ku, Okayama, Japan
+- CEO: Muhammad Qasim
+- WhatsApp / Phone: +81 80 9804 1742
+- Email: Qasimkhanksk312@gmail.com
+- Website: https://toptradingcoltd.com/
+
+## Available cars
+
+Prices are in Japanese yen for the car; shipping to the buyer's port is separate.
+
+- Honda Fit Hybrid — ¥281,000
+- Volkswagen Polo (2013) — ¥285,000
+- Honda Fit Hybrid — ¥300,000
+- Volkswagen Golf — ¥311,000
+- Toyota Prius (Grey, 261,874 km) — ¥590,000
+- Toyota Aqua S Style Black (2020, Black, 71,614 km) — ¥600,000
+- Toyota Aqua G Soft Leather Selection (White) — ¥700,000
+- Toyota Prius (White) — ¥750,000
+- Honda Fit e:HEV Luxe (2020, Red, 21,764 km, chassis GR3-1018103) — ¥811,450
+- Toyota Aqua Z (2021, 20,000 km) — ¥1,400,000
+- Toyota Prius (2021, 10,000 km) — ¥1,700,000
+
+## Pages
+
+- [Home](https://toptradingcoltd.com/): available cars with photos and prices, about the company, how exporting works, FAQs, and contact details.
+- [Sitemap](https://toptradingcoltd.com/sitemap.xml): XML sitemap for search engines.
